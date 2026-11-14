@@ -15,6 +15,12 @@ p { margin: .4rem 0; }
 address { font-style: normal; margin-top: 1.5rem; }
 a { display: flex; align-items: center; min-height: 44px; padding: .5rem .8rem; margin: .5rem 0; background: #eaf4f5; color: #124f5e; border-radius: .4rem; overflow-wrap: anywhere; }
 a:focus-visible { outline: 3px solid #176778; outline-offset: 3px; }
+section { margin-top: 1.75rem; }
+details { border-top: 1px solid #d2dfe2; }
+details:last-child { border-bottom: 1px solid #d2dfe2; }
+summary { cursor: pointer; font-weight: 650; padding: .75rem 0; }
+details p { margin: 0 0 .75rem; }
+summary:focus-visible { outline: 3px solid #176778; outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -35,6 +41,44 @@ a:focus-visible { outline: 3px solid #176778; outline-offset: 3px; }
     <a hidden>Company website</a>
     <a hidden>Brochures</a>
   </nav>
+  <section aria-labelledby="services">
+    <h2 id="services">Our services</h2>
+    <details>
+      <summary>HSE — Health, Safety and Environment</summary>
+      <p><strong>Training.</strong> Train teams to identify hazards, work safely, respond to emergencies and apply environmental controls.</p>
+      <p><strong>Consultation.</strong> Review workplace risks and help develop safe work procedures, incident reporting and environmental management practices.</p>
+    </details>
+    <details>
+      <summary>TPM — Total Productive Maintenance</summary>
+      <p><strong>Training.</strong> Train operators and maintenance teams in equipment checks, routine care and identifying recurring losses.</p>
+      <p><strong>Consultation.</strong> Assess downtime and maintenance practices, then help set up preventive maintenance and track equipment performance.</p>
+    </details>
+    <details>
+      <summary>ISO — Management Systems</summary>
+      <p><strong>Training.</strong> Train staff on applicable ISO requirements, internal auditing and corrective action.</p>
+      <p><strong>Consultation.</strong> Assess gaps, help implement the management system and prepare teams for independent certification audits where applicable.</p>
+    </details>
+    <details>
+      <summary>Legal and Regulatory Compliance</summary>
+      <p><strong>Training.</strong> Train responsible staff on applicable obligations, documentation and inspection readiness.</p>
+      <p><strong>Consultation.</strong> Help identify applicable requirements, maintain a compliance register and track actions and supporting records.</p>
+    </details>
+    <details>
+      <summary>ESG — Environmental, Social and Governance</summary>
+      <p><strong>Training.</strong> Train teams to identify ESG priorities, collect data and understand reporting responsibilities.</p>
+      <p><strong>Consultation.</strong> Help assess current practices, define indicators and set up an improvement and reporting plan.</p>
+    </details>
+    <details>
+      <summary>5S — Workplace Organisation</summary>
+      <p><strong>Training.</strong> Train teams in Sort, Set in Order, Shine, Standardise and Sustain using practical workplace examples.</p>
+      <p><strong>Consultation.</strong> Help run a pilot, create visual standards and set up routine checks to sustain improvements.</p>
+    </details>
+    <details>
+      <summary>CSR — Corporate Social Responsibility</summary>
+      <p><strong>Training.</strong> Train project teams to assess community needs, plan activities and measure outcomes.</p>
+      <p><strong>Consultation.</strong> Help identify, plan and carry out environmental and community development projects, and track their progress.</p>
+    </details>
+  </section>
 </main>
 </body>
 </html>
