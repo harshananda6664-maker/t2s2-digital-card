@@ -21,6 +21,8 @@ details:last-child { border-bottom: 1px solid #d2dfe2; }
 summary { cursor: pointer; font-weight: 650; padding: .75rem 0; }
 details p { margin: 0 0 .75rem; }
 summary:focus-visible { outline: 3px solid #176778; outline-offset: 2px; }
+nav { margin-top: 1.5rem; }
+a.brochure-primary { background: #176778; color: #fff; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -35,11 +37,11 @@ summary:focus-visible { outline: 3px solid #176778; outline-offset: 2px; }
     <a href="mailto:nandadaya.bg@gmail.com">nandadaya.bg@gmail.com</a>
     <p>Based in Mysuru, Karnataka, India.</p>
   </address>
-  <nav aria-label="Company resources" hidden>
-    <!-- Add verified destinations in href, then remove hidden from the link and nav. -->
+  <nav aria-label="Company resources">
     <a hidden>LinkedIn</a>
     <a hidden>Company website</a>
-    <a hidden>Brochures</a>
+    <a class="brochure-primary" href="./brochure.pdf">View company brochure (PDF)</a>
+    <a href="./brochure.pdf" download="T2S2-Company-Brochure.pdf">Download brochure</a>
   </nav>
   <section aria-labelledby="services">
     <h2 id="services">Our services</h2>
